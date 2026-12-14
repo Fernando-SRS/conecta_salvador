@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conecta Salvador: oportunidades de cursos e vagas de trabalho em Salvador.">
+  <title>Conecta Salvador | Oportunidades perto de você</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Conecta Salvador - início">
+      <span class="brand-mark">CS</span>
+      <span>conecta<span class="brand-light">salvador</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#oportunidades">Oportunidades</a>
+      <a href="#como-funciona">Como funciona</a>
+      <button class="btn btn-outline" id="loginBtn">Entrar</button>
+      <button class="btn btn-primary" id="registerBtn">Cadastrar</button>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Oportunidades que aproximam pessoas</span>
+        <h1>Seu próximo passo começa <span>aqui.</span></h1>
+        <p>Encontre cursos, capacitações e vagas de trabalho em Salvador. Empresas também podem divulgar suas oportunidades gratuitamente neste projeto demonstrativo.</p>
+        <div class="hero-actions">
+          <a href="#oportunidades" class="btn btn-white">Explorar oportunidades <span>→</span></a>
+          <button class="btn btn-glass" id="heroCompanyBtn">Sou uma empresa</button>
+        </div>
+        <div class="hero-note"><span>✓</span> Uma ponte entre talentos, empresas e educação.</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+        <div class="art-card art-card-main">
+          <div class="art-icon">✦</div>
+          <div class="art-lines"><i></i><i></i><i></i></div>
+          <div class="art-pill">Novas oportunidades</div>
+        </div>
+        <div class="floating-card floating-top"><span class="float-icon">✓</span><span><b>Conexões reais</b><small>Talento + oportunidade</small></span></div>
+        <div class="floating-card floating-bottom"><span class="float-icon blue">⌁</span><span><b>Aprenda e cresça</b><small>Capacitação para todos</small></span></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong id="statOpportunities">0</strong><span>Oportunidades publicadas</span></div>
+      <div><strong>Salvador</strong><span>Nosso ponto de encontro</span></div>
+      <div><strong>100%</strong><span>Foco em conectar pessoas</span></div>
+    </section>
+
+    <section class="section" id="oportunidades">
+      <div class="section-heading">
+        <div><span class="section-kicker">DESCUBRA POSSIBILIDADES</span><h2>Oportunidades em destaque</h2><p>Pesquise por vagas de trabalho ou cursos disponíveis.</p></div>
+        <button class="btn btn-primary" id="postBtn">＋ Publicar oportunidade</button>
+      </div>
+      <div class="filters">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar por título, empresa ou área..."></label>
+        <select id="typeFilter" aria-label="Filtrar por tipo"><option value="todos">Todas as oportunidades</option><option value="vaga">Vagas de trabalho</option><option value="curso">Cursos</option></select>
+        <select id="areaFilter" aria-label="Filtrar por área"><option value="todas">Todas as áreas</option><option>Administração</option><option>Tecnologia</option><option>Comércio</option><option>Saúde</option><option>Educação</option><option>Serviços</option><option>Outras</option></select>
+      </div>
+      <div class="results-line"><span id="resultsCount">0 oportunidades</span><span>Salvador e região</span></div>
+      <div class="opportunity-grid" id="opportunityGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>Nenhuma oportunidade encontrada</h3><p>Tente mudar os filtros ou faça uma nova busca.</p><button class="btn btn-outline" id="clearFilters">Limpar filtros</button></div>
+    </section>
+
+    <section class="how-section" id="como-funciona">
+      <div class="how-intro"><span class="section-kicker">SIMPLES ASSIM</span><h2>Conectar é o primeiro passo para transformar.</h2><p>Uma plataforma pensada para facilitar o encontro entre quem busca uma oportunidade e quem tem algo a oferecer.</p></div>
+      <div class="how-cards">
+        <article class="how-card"><span class="step">01</span><div class="how-icon">♙</div><h3>Crie seu cadastro</h3><p>Entre como candidato ou cadastre sua empresa em poucos passos.</p></article>
+        <article class="how-card"><span class="step">02</span><div class="how-icon">⌕</div><h3>Encontre oportunidades</h3><p>Explore cursos e vagas por área e encontre o que combina com você.</p></article>
+        <article class="how-card"><span class="step">03</span><div class="how-icon">↗</div><h3>Faça acontecer</h3><p>Veja os detalhes e entre em contato com quem publicou.</p></article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div><span class="section-kicker light">SUA EMPRESA TEM UMA OPORTUNIDADE?</span><h2>Ajude Salvador a crescer.</h2><p>Publique vagas e cursos e encontre pessoas prontas para dar o próximo passo.</p></div>
+      <button class="btn btn-white" id="ctaCompanyBtn">Cadastrar minha empresa <span>→</span></button>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">CS</span><span>conecta<span class="brand-light">salvador</span></span></a><p>Projeto acadêmico demonstrativo • Conectando talentos e oportunidades em Salvador.</p><span>© <span id="year"></span> Conecta Salvador</span></footer>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Fechar">×</button>
+      <div class="modal-heading"><span class="section-kicker">CONECTA SALVADOR</span><h2 id="modalTitle">Crie sua conta</h2><p id="modalDescription">Escolha como deseja participar da plataforma.</p></div>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
